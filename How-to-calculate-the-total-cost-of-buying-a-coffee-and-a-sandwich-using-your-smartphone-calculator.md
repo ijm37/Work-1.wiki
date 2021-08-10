@@ -15,4 +15,4 @@
 
 7. The number that shows up is the amount you need to pay to get a coffee and a sandwich 
 
-If you want to buy more items, then enter the price of each of the items separated by ‘+’, and tap the ‘=‘ button on your screen to get the updated final cost
+If you want to buy more items, then enter the price of each item separated by ‘+’, and tap the ‘=‘ button on your screen to get the updated total cost
