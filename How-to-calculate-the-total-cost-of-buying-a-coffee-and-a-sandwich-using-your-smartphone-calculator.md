@@ -5,7 +5,7 @@
 
 2. The calculator app helps you do mathematical calculations
 
-3. Now, to calculate the total cost of buying a coffee and a sandwich, enter the price of one of the two items  (e.g. if the coffee costs, then enter 1)
+3. Now, to calculate the total cost of buying a coffee and a sandwich, enter the price of one of the two items  (e.g. if the coffee costs $1, then enter 1)
 
 4. Tap the ‘+’ button on your screen
 
